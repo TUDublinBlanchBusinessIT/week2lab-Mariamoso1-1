@@ -1,6 +1,6 @@
 <?PHP
-$X=$_POST['firstName'];
-$Y=$_POST['surName'];
+$X=$_GET['firstName'];
+$Y=$_GET['surName'];
 
 echo "Your full name is " . $X . " " . $Y;
 
